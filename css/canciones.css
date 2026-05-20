@@ -1,0 +1,372 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    background:
+   linear-gradient(rgba(255,245,248,0.45),
+  rgba(255, 137, 178, 0.5)),
+
+   url("../IMAGENES/flor.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    overflow-x: hidden;
+
+    font-family: 'Montserrat', sans-serif;
+
+    color: #5f4553;
+
+    position: relative;
+}
+
+/* ESTRELLAS Y BRILLOS */
+
+.brillos{
+
+    position: fixed;
+
+    width: 100%;
+    height: 100%;
+
+    background-image:
+
+    radial-gradient(rgba(255,255,255,0.75) 1px,
+    transparent 1px),
+
+    radial-gradient(rgba(0,0,0,0.28) 1px,
+    transparent 1px);
+
+    background-size:
+    110px 110px,
+    150px 150px;
+
+    background-position:
+    0 0,
+    40px 60px;
+
+    opacity: 0.35;
+
+    animation: estrellas 12s linear infinite;
+
+    z-index: -1;
+}
+
+@keyframes estrellas{
+
+    from{
+        transform: translateY(0px);
+    }
+
+    to{
+        transform: translateY(-120px);
+    }
+}
+
+/* MENU */
+
+.menu{
+
+    position: fixed;
+
+    top: 18px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 88%;
+
+    padding: 18px 30px;
+
+    border-radius: 40px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 28px;
+
+    background: rgba(255, 93, 182, 0.226);
+
+    backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(24, 23, 23, 0.705);
+
+    box-shadow:
+    0 0 20px rgba(255,192,203,0.15);
+
+    z-index: 1000;
+}
+
+.menu a{
+
+    text-decoration: none;
+
+    color: #470b2b;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    transition: 0.4s;
+}
+
+.menu a:hover{
+
+    color: #b8064a;
+
+    transform: scale(1.06);
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+
+    width: 82%;
+
+    margin: auto;
+
+    padding-top: 150px;
+
+    text-align: center;
+}
+
+/* TITULOS */
+
+h1{
+
+    font-family: 'Parisienne', cursive;
+
+    font-size: 88px;
+
+    color: #d42571ad;
+
+    margin-bottom: 5px;
+
+    text-shadow:
+    0 0 18px rgb(255, 254, 177);
+}
+
+h2{
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 24px;
+
+    font-weight: 400;
+
+    margin-bottom: 50px;
+
+    color: #27091d;
+}
+
+/* CARTA PERGAMINO */
+
+.carta{
+
+    width: 72%;
+
+    margin: auto;
+
+    padding: 60px 65px;
+
+    background:
+    linear-gradient(to bottom,
+    rgba(255, 250, 245, 0.527),
+    rgba(248, 238, 228, 0.493));
+
+    border-radius: 12px;
+
+    border:
+    2px solid rgba(5, 5, 5, 0.493);
+
+    box-shadow:
+    0 0 30px rgb(180, 140, 120),
+
+    inset 0 0 20px rgba(255,255,255,0.35);
+
+    position: relative;
+
+    margin-bottom: 65px;
+}
+
+.carta::before{
+
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border:
+    1px dashed rgba(180,140,120,0.28);
+
+    border-radius: 8px;
+}
+
+.carta p{
+
+    position: relative;
+
+    z-index: 2;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 20px;
+
+    line-height: 2.1;
+
+    text-align: justify;
+
+    color: #6a4d59;
+}
+
+/* TABLA */
+
+.tabla-canciones{
+
+    width: 58%;
+
+    margin: auto;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow:
+    0 0 25px rgba(8, 8, 8, 0.452);
+
+    margin-bottom: 70px;
+}
+
+.song{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    padding: 24px 30px;
+
+    background:
+    rgba(255,255,255,0.55);
+
+    border-bottom:
+    1px solid rgba(220,190,205,0.45);
+
+    transition: 0.4s;
+
+    font-size: 17px;
+
+    color: #694c5a;
+
+    text-align: left;
+
+    backdrop-filter: blur(6px);
+}
+
+.song:last-child{
+
+    border-bottom: none;
+}
+
+.song:hover{
+
+    background:
+    rgba(255,240,245,0.82);
+
+    padding-left: 40px;
+
+    box-shadow:
+    inset 0 0 20px rgba(255,255,255,0.35);
+}
+
+.song span{
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 30px;
+
+    color: #cf8ca7;
+}
+
+/* BOTON */
+
+.contenedor-boton{
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-bottom: 70px;
+}
+
+.boton{
+
+    text-decoration: none;
+
+    padding: 16px 42px;
+
+    border-radius: 40px;
+
+    background:
+    linear-gradient(to right,
+    #ffbbd2,
+    #ff81b3);
+
+    color: rgb(12, 12, 12);
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+
+    transition: 0.4s;
+}
+
+.boton:hover{
+
+    transform: scale(1.06);
+
+    box-shadow:
+    0 0 25px rgba(194, 0, 120, 0.719);
+}
+
+/* FIRMA */
+
+.firma{
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 50px;
+
+    font-family: 'Parisienne', cursive;
+
+    font-size: 32px;
+
+    color: #7b4b62;
+}
+
+.firma span{
+
+    display: block;
+
+    margin-top: 8px;
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 12px;
+
+    letter-spacing: 6px;
+
+    color: #0c0c0c;
+}

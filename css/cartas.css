@@ -1,0 +1,611 @@
+/* ===================================== */
+/* RESET */
+/* ===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===================================== */
+/* BODY */
+/* ===================================== */
+
+.cartas-body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:'Montserrat', sans-serif;
+
+    background:
+
+    linear-gradient(
+    180deg,
+    rgba(255,240,243,0.82),
+    rgb(223, 94, 148),
+    rgb(241, 142, 167),
+    rgba(255,240,243,0.84)),
+
+    url("../IMAGENES/cuatro.jpeg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+    position:relative; 
+
+    color:#5a2433;
+}
+
+/* ===================================== */
+/* MUSICA */
+/* ===================================== */
+
+.musica{
+
+    position:fixed;
+
+    bottom:12px;
+
+    right:12px;
+
+    z-index:99999;
+
+    opacity:0.10;
+
+    transition:0.4s;
+}
+
+.musica:hover{
+
+    opacity:0.45;
+}
+
+audio{
+
+    width:95px;
+
+    height:22px;
+
+    filter:
+    brightness(0.7)
+    contrast(0.8);
+
+    border-radius:30px;
+} 
+/* ===================================== */
+/* CORAZONES */
+/* ===================================== */
+
+.corazones{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    z-index:-1;
+}
+
+/* CORAZONES */
+
+.corazones span{
+
+    position:absolute;
+
+    color:rgba(255,255,255,0.35);
+
+    font-size:28px;
+
+    animation:flotar 8s linear infinite;
+}
+
+/* POSICIONES */
+
+.corazones span:nth-child(1){
+
+    left:10%;
+    top:90%;
+}
+
+.corazones span:nth-child(2){
+
+    left:30%;
+    top:95%;
+}
+
+.corazones span:nth-child(3){
+
+    left:55%;
+    top:92%;
+}
+
+.corazones span:nth-child(4){
+
+    left:75%;
+    top:96%;
+}
+
+.corazones span:nth-child(5){
+
+    left:90%;
+    top:90%;
+}
+
+/* ANIMACION */
+
+@keyframes flotar{
+
+    0%{
+
+        transform:translateY(0px);
+
+        opacity:0;
+    }
+
+    50%{
+
+        opacity:1;
+    }
+
+    100%{
+
+        transform:translateY(-900px);
+
+        opacity:0;
+    }
+}
+
+/* ===================================== */
+/* CONTENEDOR */
+/* ===================================== */
+
+.cartas{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    padding:45px 20px;
+}
+
+/* ===================================== */
+/* TITULO */
+/* ===================================== */
+
+.titulo-cartas{
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+    max-width:720px;
+}
+
+/* TITULO */
+
+.titulo-cartas h1{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:82px;
+
+    font-weight:normal;
+
+    color:#b03a5b;
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 18px rgba(255,120,160,0.22);
+}
+
+/* TEXTO */
+
+.titulo-cartas p{
+
+    font-size:16px;
+
+    line-height:2.1;
+
+    color:#7a4152;
+}
+
+/* ===================================== */
+/* SOBRES */
+/* ===================================== */
+
+.contenedor-sobres{
+
+    width:100%;
+
+    max-width:760px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+}
+
+/* SOBRE */
+
+.sobre{
+
+    background:
+    linear-gradient(
+    135deg,
+    #ebc0c0,
+    #e9c1cd);
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(17, 16, 16, 0.5);
+
+    box-shadow:
+    0 0 30px rgba(255,120,160,0.12);
+
+    transition:0.5s;
+}
+
+/* HOVER */
+
+.sobre:hover{
+
+    transform:
+    translateY(-5px);
+
+    box-shadow:
+    0 0 45px rgba(255,120,160,0.22);
+}
+
+/* ===================================== */
+/* TITULOS SOBRES */
+/* ===================================== */
+
+summary{
+
+    list-style:none;
+
+    cursor:pointer;
+
+    padding:26px 30px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:0.5s;
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:42px;
+
+    color:#b03a5b;
+
+    letter-spacing:1px;
+
+    text-shadow:
+    0 0 10px rgba(255,120,160,0.15);
+}
+
+/* QUITAR FLECHA */
+
+summary::-webkit-details-marker{
+
+    display:none;
+}
+
+/* HOVER */
+
+summary:hover{
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(255,255,255,0.5),
+    rgba(255,240,245,0.9));
+
+    color:#d6336c;
+
+    letter-spacing:2px;
+}
+
+/* ===================================== */
+/* CARTAS */
+/* ===================================== */
+
+.carta{
+
+    padding:0 38px 38px;
+
+    font-size:16px;
+
+    line-height:2.2;
+
+    color:#6b3445;
+
+    text-align:center;
+
+    animation:aparecer 0.5s ease;
+}
+
+/* ANIMACION */
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-10px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0px);
+    }
+}
+
+/* ===================================== */
+/* FIRMA */
+/* ===================================== */
+
+.firma{
+
+    margin-top:60px;
+
+    text-align:center;
+
+    padding-bottom:20px;
+}
+
+/* TEXTO FIRMA */
+
+.firma h2{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:46px;
+
+    color:#b03a5b;
+
+    font-weight:normal;
+
+    margin-bottom:8px;
+
+    text-shadow:
+    0 0 15px rgba(255,120,160,0.18);
+}
+
+/* NOMBRE */
+
+.firma p{
+
+    font-size:15px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    color:#8a4b5d;
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media(max-width:768px){
+
+    .titulo-cartas h1{
+
+        font-size:58px;
+    }
+
+    .titulo-cartas p{
+
+        font-size:15px;
+    }
+
+    summary{
+
+        font-size:30px;
+
+        padding:22px;
+    }
+
+    .carta{
+
+        font-size:15px;
+
+        line-height:2;
+    }
+
+    .firma h2{
+
+        font-size:34px;
+    }
+
+    .firma p{
+
+        font-size:12px;
+
+        letter-spacing:2px;
+    }
+
+    audio{
+
+        width:150px;
+    }
+}
+/* ===================================== */
+/* BOTON SIGUIENTE */
+/* ===================================== */
+
+.boton-siguiente{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:45px auto 0;
+
+    width:fit-content;
+
+    text-decoration:none;
+
+    padding:14px 30px;
+
+    border-radius:40px;
+
+    background:
+    rgba(255,255,255,0.75);
+
+    backdrop-filter:blur(10px);
+
+    color:#b03a5b;
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:34px;
+
+    letter-spacing:1px;
+
+    transition:0.5s;
+
+    border:1px solid rgba(255,255,255,0.5);
+
+    box-shadow:
+    0 0 25px rgb(248, 105, 148);
+}
+
+/* HOVER */
+
+.boton-siguiente:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.03);
+
+    background:
+    rgba(241, 196, 239, 0.95);
+
+    color:#332328;
+
+    box-shadow:
+    0 0 35px rgba(255,120,160,0.2);
+}
+/* ===================================== */
+/* AJUSTE TAMAÑOS */
+/* ===================================== */
+
+/* TITULO */
+
+.titulo-cartas h1{
+
+    font-size:68px;
+}
+
+.titulo-cartas p{
+
+    font-size:15px;
+
+    line-height:2;
+}
+
+/* CONTENEDOR */
+
+.contenedor-sobres{
+
+    max-width:680px;
+
+    gap:22px;
+}
+
+/* SOBRES */
+
+.sobre{
+
+    border-radius:28px;
+}
+
+/* TITULO SOBRE */
+
+summary{
+
+    font-size:34px;
+
+    padding:22px 24px;
+}
+
+/* TEXTO CARTA */
+
+.carta{
+
+    padding:0 30px 30px;
+
+    font-size:15px;
+
+    line-height:2;
+}
+
+/* BOTON */
+
+.boton-siguiente{
+
+    padding:12px 26px;
+
+    font-size:28px;
+}
+
+/* FIRMA */
+
+.firma{
+
+    margin-top:45px;
+}
+
+.firma h2{
+
+    font-size:35px;
+}
+
+.firma p{
+
+    font-size:11px;
+
+    letter-spacing:3px;
+}
+
+/* AUDIO */
+
+audio{
+
+    width:160px;
+
+    height:32px;
+}

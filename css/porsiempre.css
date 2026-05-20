@@ -1,0 +1,553 @@
+/* ===================================== */
+/* RESET */
+/* ===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===================================== */
+/* BODY */
+/* ===================================== */
+
+.porsiempre-body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:'Montserrat', sans-serif;
+
+    background:
+
+    radial-gradient(circle at top,
+    rgba(255,170,40,0.18),
+    transparent 18%),
+
+    radial-gradient(circle at bottom,
+    rgba(255,120,0,0.12),
+    transparent 25%),
+
+    linear-gradient(
+    180deg,
+    rgb(2, 2, 2),
+    rgba(194, 100, 28, 0.88),
+    rgba(150, 78, 27, 0.85),
+    rgb(0, 0, 0)),
+
+    url("../IMAGENES/dragon.jpeg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+    position:relative;
+
+    color:white;
+}
+
+/* ===================================== */
+/* ESTRELLAS */
+/* ===================================== */
+
+.estrellas{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+    left:0;
+
+    background-image:
+    radial-gradient(rgba(255,255,255,0.85) 1px, transparent 1px);
+
+    background-size:90px 90px;
+
+    opacity:0.30;
+
+    animation: moverEstrellas 14s linear infinite;
+
+    z-index:-5;
+}
+
+@keyframes moverEstrellas{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-120px);
+    }
+}
+
+/* ===================================== */
+/* MUSICA */
+/* ===================================== */
+
+.musica{
+
+    position:fixed;
+
+    bottom:12px;
+
+    right:12px;
+
+    z-index:99999;
+
+    opacity:0.10;
+
+    transition:0.4s;
+}
+
+.musica:hover{
+
+    opacity:0.45;
+}
+
+audio{
+
+    width:95px;
+
+    height:22px;
+
+    filter:
+    brightness(0.7)
+    contrast(0.8);
+
+    border-radius:30px;
+} 
+
+/* ===================================== */
+/* UNIVERSO */
+/* ===================================== */
+
+.universo{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:70px 20px;
+}
+
+/* ===================================== */
+/* TITULO */
+/* ===================================== */
+
+.titulo{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.titulo h1{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:95px;
+
+    font-weight:normal;
+
+    line-height:0.9;
+
+    color:#ffb42a;
+
+    text-shadow:
+    0 0 12px rgba(80, 63, 25, 0.85),
+    0 0 35px rgba(61, 35, 12, 0.6),
+    0 0 60px rgba(255,80,0,0.35);
+
+    margin-bottom:22px;
+}
+
+.titulo p{
+
+    color:#ffe6c2;
+
+    font-size:15px;
+
+    line-height:1.9;
+
+    letter-spacing:2px;
+}
+
+/* ===================================== */
+/* CONTENEDOR ESFERAS */
+/* ===================================== */
+
+.contenedor-esferas{
+
+    width:760px;
+
+    max-width:95%;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4, 1fr);
+
+    justify-items:center;
+
+    gap:65px 30px;
+
+    margin-bottom:80px;
+
+    position:relative;
+}
+
+/* ===================================== */
+/* ESFERAS */
+/* ===================================== */
+
+.esfera{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    position:relative;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:0.5s;
+
+    z-index:2;
+
+    animation: flotar 4s ease-in-out infinite;
+
+    background:
+
+    radial-gradient(circle at 30% 25%,
+    rgba(255,255,255,0.95),
+    rgba(255,240,180,0.95) 10%,
+    #ffcb52 25%,
+    #ff9900 60%,
+    #b84500 100%);
+
+    border:2px solid rgba(255, 187, 0, 0.74);
+
+    box-shadow:
+    inset -12px -15px 25px rgba(90,20,0,0.45),
+    inset 10px 10px 25px rgba(255,255,255,0.20),
+    0 0 30px rgba(255,150,0,0.55),
+    0 0 70px rgba(255,90,0,0.18);
+}
+
+/* BRILLO SUPERIOR */
+
+.esfera::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:42px;
+
+    height:20px;
+
+    border-radius:50%;
+
+    background:
+    rgba(255, 255, 255, 0.945);
+
+    top:18px;
+
+    left:22px;
+
+    transform:rotate(-20deg);
+
+    filter:blur(2px);
+}
+
+/* HOVER */
+
+.esfera:hover{
+
+    transform:
+    scale(1.10)
+    translateY(-10px);
+
+    box-shadow:
+    inset -12px -15px 25px rgba(90,20,0,0.45),
+    inset 10px 10px 25px rgba(255,255,255,0.20),
+    0 0 45px rgb(255, 238, 0),
+    0 0 90px rgba(255,90,0,0.35);
+
+    z-index:100;
+}
+
+/* ===================================== */
+/* ESTRELLAS */
+/* ===================================== */
+
+.estrellas-esfera{
+
+    color:#9c0000;
+
+    font-size:17px;
+
+    letter-spacing:1px;
+
+    text-shadow:
+    0 0 8px rgba(255,255,255,0.35);
+}
+
+/* ===================================== */
+/* MENSAJES */
+/* ===================================== */
+
+.mensaje,
+.mensaje-final{
+
+    position:absolute;
+
+    width:240px;
+
+    padding:18px;
+
+    border-radius:25px;
+
+    background:
+    rgba(10,10,10,0.96);
+
+    border:1px solid rgba(255,180,70,0.25);
+
+    backdrop-filter:blur(12px);
+
+    text-align:center;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    top:145px;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:0.45s;
+
+    box-shadow:
+    0 0 30px rgba(255,140,0,0.22);
+
+    z-index:999;
+}
+
+/* TEXTO */
+
+.mensaje{
+
+    font-size:13px;
+
+    line-height:1.8;
+
+    color:#fff0d8;
+}
+
+.mensaje-final h2{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:38px;
+
+    color:#ffbc47;
+
+    margin-bottom:10px;
+}
+
+.mensaje-final p{
+
+    font-size:13px;
+
+    line-height:1.8;
+
+    color:#fff0d8;
+}
+
+/* MOSTRAR */
+
+.esfera:hover .mensaje,
+.esfera:hover .mensaje-final{
+
+    opacity:1;
+
+    top:150px;
+}
+
+/* ===================================== */
+/* ESFERA FINAL */
+/* ===================================== */
+
+.esfera-final{
+
+    background:
+
+    radial-gradient(circle at 30% 25%,
+    rgba(255,255,255,1),
+    rgba(255,250,200,1) 10%,
+    #ffd65c 25%,
+    #ff9d00 58%,
+    #ff4d00 100%);
+
+    box-shadow:
+    inset -12px -15px 25px rgba(90,20,0,0.45),
+    inset 10px 10px 25px rgba(255,255,255,0.20),
+    0 0 40px rgba(255,190,0,0.90),
+    0 0 100px rgba(255,100,0,0.40);
+}
+
+/* ===================================== */
+/* ANIMACION */
+/* ===================================== */
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* ===================================== */
+/* BOTON */
+/* ===================================== */
+
+.boton-final{
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+    145deg,
+    #ffb300,
+    #ff6a00);
+
+    color:white;
+
+    font-size:15px;
+
+    letter-spacing:2px;
+
+    transition:0.5s;
+
+    box-shadow:
+    0 0 25px rgba(0, 0, 0, 0.774);
+}
+
+.boton-final:hover{
+
+    transform:
+    scale(1.05)
+    translateY(-4px);
+
+    box-shadow:
+    0 0 40px rgba(255,170,0,0.60);
+}
+
+/* ===================================== */
+/* FIRMA */
+/* ===================================== */
+
+.firma{
+
+    margin-top:50px;
+
+    text-align:center;
+}
+
+.firma h2{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:42px;
+
+    color:#ffb347;
+
+    font-weight:normal;
+
+    margin-bottom:10px;
+
+    text-shadow:
+    0 0 15px rgba(255,170,50,0.35);
+}
+
+.firma p{
+
+    font-size:13px;
+
+    letter-spacing:6px;
+
+    color:#fff1dc;
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media(max-width:850px){
+
+    .contenedor-esferas{
+
+        grid-template-columns:
+        repeat(2, 1fr);
+
+        gap:75px 20px;
+    }
+
+    .titulo h1{
+
+        font-size:68px;
+    }
+
+    .esfera{
+
+        width:100px;
+
+        height:100px;
+    }
+
+    .mensaje,
+    .mensaje-final{
+
+        width:210px;
+    }
+}

@@ -1,0 +1,443 @@
+/* ===================================== */
+/* RESET */
+/* ===================================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===================================== */
+/* BODY */
+/* ===================================== */
+
+body{
+
+    background:
+
+    linear-gradient(
+    rgba(25,18,13,0.78),
+    rgba(43,29,20,0.72),
+    rgba(18,11,7,0.82)),
+
+    radial-gradient(circle at top,
+    rgba(218, 155, 61, 0.32),
+    transparent 30%),
+
+    url("../IMAGENES/7.jpeg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+    overflow-x: hidden;
+
+    font-family: 'Montserrat', sans-serif;
+
+    color: white;
+
+    min-height: 100vh;
+
+    position: relative;
+}
+
+/* ===================================== */
+/* MENU */
+/* ===================================== */
+
+.menu-musica{
+
+    position: fixed;
+
+    top: 20px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 1000;
+
+    display: flex;
+
+    gap: 15px;
+
+    background: rgba(39, 33, 33, 0.178);
+
+    backdrop-filter: blur(12px);
+
+    padding: 14px 28px;
+
+    border-radius: 40px;
+
+    border: 1px solid rgba(243, 208, 7, 0.342);
+
+    box-shadow:
+    0 0 25px rgba(212,175,120,0.22);
+}
+
+.menu-musica a{
+
+    text-decoration: none;
+
+    color: #f7d7ad;
+
+    font-size: 13px;
+
+    letter-spacing: 1px;
+
+    transition: 0.4s;
+}
+
+.menu-musica a:hover{
+
+    color: white;
+
+    text-shadow:
+    0 0 12px #d8aa68;
+}
+
+/* ===================================== */
+/* AUDIO */
+/* ===================================== */
+
+.audio{
+
+    position: fixed;
+
+    bottom: 10px;
+
+    right: 10px;
+
+    z-index: 99999;
+
+    opacity: 0.14;
+
+    transition: 0.4s;
+}
+
+.audio:hover{
+
+    opacity: 0.55;
+
+    transform: scale(1.02);
+}
+
+.audio audio{
+
+    width: 82px;
+
+    height: 20px;
+
+    border-radius: 30px;
+
+    filter:
+    brightness(0.75)
+    contrast(0.85)
+    saturate(0.8);
+}
+
+/* ===================================== */
+/* CONTENEDOR */
+/* ===================================== */
+
+.contenedor{
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding-top: 170px;
+
+    padding-bottom: 100px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: center;
+
+    gap: 60px;
+}
+
+/* ===================================== */
+/* FOTO */
+/* ===================================== */
+
+.foto{
+
+    position: sticky;
+
+    top: 130px;
+}
+
+.foto img{
+
+    width: 320px;
+
+    border-radius: 30px;
+
+    border: 3px solid rgba(0, 0, 0, 0.65);
+
+    box-shadow:
+    0 0 35px rgba(247, 223, 5, 0.685),
+    0 0 70px rgba(255, 255, 255, 0.781);
+
+    transition: 0.5s;
+}
+
+.foto img:hover{
+
+    transform: scale(1.03);
+}
+
+/* ===================================== */
+/* TEXTO */
+/* ===================================== */
+
+.texto{
+
+    width: 60%;
+}
+
+.texto h1{
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 72px;
+
+    font-weight: 500;
+
+    color: #030303;
+
+    margin-bottom: 10px;
+
+    text-shadow:
+    0 0 18px rgba(212,175,120,0.4);
+}
+
+.texto h2{
+
+    font-size: 22px;
+
+    letter-spacing: 4px;
+
+    font-weight: 300;
+
+    color: #0a0a0a;
+
+    margin-bottom: 40px;
+}
+
+.texto p{
+
+    font-size: 16px;
+
+    line-height: 2.2;
+
+    color: #fff1df;
+
+    text-align: justify;
+
+    background: rgba(255,255,255,0.05);
+
+    border: 1px solid rgba(255,220,170,0.10);
+
+    padding: 45px;
+
+    border-radius: 30px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow:
+    0 0 30px rgba(212,175,120,0.12);
+}
+
+/* ===================================== */
+/* ESTRELLAS */
+/* ===================================== */
+
+.estrellas{
+
+    position: fixed;
+
+    width: 100%;
+
+    height: 100%;
+
+    top: 0;
+
+    left: 0;
+
+    background-image:
+    radial-gradient(rgba(255,235,210,0.9) 1px, transparent 1px);
+
+    background-size: 70px 70px;
+
+    opacity: 0.22;
+
+    animation: estrellas 8s linear infinite;
+
+    z-index: -2;
+}
+
+@keyframes estrellas{
+
+    from{
+        transform: translateY(0);
+    }
+
+    to{
+        transform: translateY(-70px);
+    }
+}
+
+/* ===================================== */
+/* BRILLOS */
+/* ===================================== */
+
+.brillos::before,
+.brillos::after{
+
+    content: "❀ ✧ ❀ ✧ ❀";
+
+    position: fixed;
+
+    font-size: 28px;
+
+    color: rgba(255,220,180,0.16);
+
+    letter-spacing: 18px;
+
+    z-index: -1;
+
+    animation: mover 12s linear infinite;
+}
+
+.brillos::before{
+
+    top: 15%;
+
+    left: -10%;
+}
+
+.brillos::after{
+
+    bottom: 15%;
+
+    right: -10%;
+}
+
+@keyframes mover{
+
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(120vw);
+    }
+}
+
+/* ===================================== */
+/* FIRMA */
+/* ===================================== */
+
+.firma{
+
+    text-align: center;
+
+    margin-top: 35px;
+
+    margin-bottom: 55px;
+
+    font-family: 'Parisienne', cursive;
+
+    font-size: 32px;
+
+    color: #ac6b0b;
+
+    font-weight: normal;
+
+    line-height: 1.5;
+}
+
+.firma span{
+
+    display: block;
+
+    margin-top: 8px;
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 13px;
+
+    letter-spacing: 6px;
+
+    color: #f3e9ef;
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media(max-width: 1000px){
+
+    .contenedor{
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .foto{
+
+        position: relative;
+
+        top: 0;
+    }
+
+    .texto{
+
+        width: 100%;
+    }
+
+    .texto h1{
+
+        font-size: 55px;
+
+        text-align: center;
+    }
+
+    .texto h2{
+
+        text-align: center;
+    }
+
+    .foto img{
+
+        width: 260px;
+    }
+
+    .menu-musica{
+
+        width: 92%;
+
+        overflow-x: auto;
+
+        justify-content: flex-start;
+    }
+
+    .audio audio{
+
+        width: 75px;
+
+        height: 18px;
+    }
+}

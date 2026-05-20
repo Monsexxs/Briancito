@@ -1,0 +1,539 @@
+/* ===================================== */
+/* RESET */
+/* ===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===================================== */
+/* BODY */
+/* ===================================== */
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:'Poppins', sans-serif;
+
+    color:white;
+
+    background:
+
+    radial-gradient(circle at top,
+    rgba(120,170,255,0.25),
+    transparent 25%),
+
+    radial-gradient(circle at bottom right,
+    rgba(255,255,255,0.08),
+    transparent 30%),
+
+    linear-gradient(
+    135deg,
+    rgba(2,4,15,0.82),
+    rgba(8,17,32,0.76),
+    rgba(94,128,192,0.55),
+    rgba(223, 236, 112, 0.753),
+    rgba(5,8,22,0.85)),
+
+    url("../IMAGENES/uno.jpeg");
+
+    background-size: 100%;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+    position:relative;
+}
+
+/* ===================================== */
+/* ESTRELLAS */
+/* ===================================== */
+
+.stars{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100vh;
+
+    top:0;
+
+    left:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+}
+
+.stars span{
+
+    position:absolute;
+
+    display:block;
+
+    width:4px;
+
+    height:4px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:
+    0 0 10px white,
+    0 0 20px #8cc8ff,
+    0 0 40px #8cc8ff;
+
+    animation:animar 10s linear infinite;
+}
+
+/* POSICIONES */
+
+.stars span:nth-child(1){
+    top:10%;
+    left:15%;
+}
+
+.stars span:nth-child(2){
+    top:25%;
+    left:75%;
+}
+
+.stars span:nth-child(3){
+    top:55%;
+    left:35%;
+}
+
+.stars span:nth-child(4){
+    top:80%;
+    left:10%;
+}
+
+.stars span:nth-child(5){
+    top:15%;
+    left:90%;
+}
+
+.stars span:nth-child(6){
+    top:70%;
+    left:80%;
+}
+
+.stars span:nth-child(7){
+    top:50%;
+    left:60%;
+}
+
+.stars span:nth-child(8){
+    top:20%;
+    left:45%;
+}
+
+.stars span:nth-child(9){
+    top:88%;
+    left:50%;
+}
+
+.stars span:nth-child(10){
+    top:40%;
+    left:5%;
+}
+
+/* ANIMACION */
+
+@keyframes animar{
+
+    0%{
+
+        transform:translateY(0px);
+
+        opacity:1;
+    }
+
+    100%{
+
+        transform:translateY(-120px);
+
+        opacity:0;
+    }
+}
+
+/* ===================================== */
+/* CONTENIDO */
+/* ===================================== */
+
+.inicio{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px;
+}
+
+/* ===================================== */
+/* CAJA */
+/* ===================================== */
+
+.caja{
+
+    width:90%;
+
+    max-width:920px;
+
+    padding:75px;
+
+    border-radius:45px;
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(255,255,255,0.12),
+    rgba(255,255,255,0.04));
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.6),
+    0 0 90px rgba(140,200,255,0.18);
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* ===================================== */
+/* TITULO */
+/* ===================================== */
+
+h1{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:115px;
+
+    font-weight:normal;
+
+    line-height:1;
+
+    margin-bottom:12px;
+
+    color:white;
+
+    text-shadow:
+    0 0 10px rgba(255,255,255,0.9),
+    0 0 30px rgba(140,200,255,0.9),
+    0 0 60px rgba(140,200,255,0.7);
+
+    animation:brillo 4s ease-in-out infinite;
+}
+
+/* SUBTITULO */
+
+h2{
+
+    font-size:17px;
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    color:#dcecff;
+
+    margin-bottom:55px;
+}
+
+/* BRILLO */
+
+@keyframes brillo{
+
+    0%{
+
+        text-shadow:
+        0 0 10px rgba(255,255,255,0.8),
+        0 0 25px rgba(140,200,255,0.7);
+    }
+
+    50%{
+
+        text-shadow:
+        0 0 20px rgba(255,255,255,1),
+        0 0 45px rgba(140,200,255,1),
+        0 0 90px rgba(140,200,255,0.9);
+    }
+
+    100%{
+
+        text-shadow:
+        0 0 10px rgba(255,255,255,0.8),
+        0 0 25px rgba(140,200,255,0.7);
+    }
+}
+
+/* ===================================== */
+/* MENSAJE */
+/* ===================================== */
+
+.mensaje{
+
+    font-size:20px;
+
+    font-weight:300;
+
+    line-height:2.2;
+
+    letter-spacing:1px;
+
+    color:#f3f7ff;
+
+    padding:38px;
+
+    margin-bottom:55px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+/* PRIMERA LETRA */
+
+.mensaje::first-letter{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:55px;
+
+    color:#9ed0ff;
+
+    line-height:1;
+
+    margin-right:2px;
+}
+
+/* ===================================== */
+/* GALERIA */
+/* ===================================== */
+
+.galeria{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:65px;
+}
+
+/* IMAGENES */
+
+.galeria img{
+
+    width:220px;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:30px;
+
+    border:2px solid rgb(64, 11, 88);
+
+    box-shadow:
+    0 0 30px rgb(60, 101, 139);
+
+    transition:0.6s;
+}
+
+.galeria img:hover{
+
+    transform:
+    scale(1.08)
+    translateY(-10px);
+
+    box-shadow:
+    0 0 50px rgba(140,200,255,0.9);
+}
+
+/* ===================================== */
+/* BOTON */
+/* ===================================== */
+
+.boton{
+
+    display:inline-block;
+
+    padding:22px 70px;
+
+    border-radius:70px;
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(135, 185, 226, 0.95),
+    rgba(220, 243, 166, 0.95));
+
+    color:#000000;
+
+    text-decoration:none;
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:38px;
+
+    transition:0.6s;
+
+    box-shadow:
+    0 0 25px rgb(1, 44, 85),
+    0 0 60px rgba(15, 15, 15, 0.25);
+}
+
+/* HOVER */
+
+.boton:hover{
+
+    transform:
+    scale(1.08)
+    translateY(-5px);
+
+    box-shadow:
+    0 0 35px rgba(255,255,255,0.9),
+    0 0 80px rgba(140,200,255,1);
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media(max-width:768px){
+
+    .caja{
+
+        padding:35px;
+    }
+
+    h1{
+
+        font-size:72px;
+    }
+
+    h2{
+
+        font-size:13px;
+
+        letter-spacing:4px;
+    }
+
+    .mensaje{
+
+        font-size:16px;
+
+        line-height:2;
+    }
+
+    .galeria img{
+
+        width:160px;
+
+        height:230px;
+    }
+
+    .boton{
+
+        padding:18px 40px;
+
+        font-size:28px;
+    }
+}
+.firma{
+
+    text-align: center;
+
+    margin-top: 35px;
+
+    margin-bottom: 55px;
+
+    font-family: 'Parisienne', cursive;
+
+    font-size: 35px;
+
+    color: #070427;
+
+    font-weight: normal;
+
+    line-height: 1.5;
+}
+
+.firma span{
+
+    display: block;
+
+    margin-top: 8px;
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 22px;
+
+    letter-spacing: 6px;
+
+    color: #0f0f0f;
+}
+/* ===================================== */
+/* MUSICA */
+/* ===================================== */
+
+.musica{
+
+    position:fixed;
+
+    bottom:12px;
+
+    right:12px;
+
+    z-index:99999;
+
+    opacity:0.10;
+
+    transition:0.4s;
+}
+
+.musica:hover{
+
+    opacity:0.45;
+}
+
+audio{
+
+    width:95px;
+
+    height:22px;
+
+    filter:
+    brightness(0.7)
+    contrast(0.8);
+
+    border-radius:30px;
+}

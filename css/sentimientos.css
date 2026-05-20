@@ -1,0 +1,486 @@
+/* ===================================== */
+/* RESET */
+/* ===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===================================== */
+/* BODY */
+/* ===================================== */
+
+.sentimientos-body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:'Montserrat', sans-serif;
+
+    background:
+
+    linear-gradient(
+    180deg,
+    rgba(10, 10, 20, 0.76),
+    rgba(34, 18, 54, 0.315),
+    rgba(66, 28, 88, 0.411),
+    rgba(22, 10, 30, 0.356)),
+
+    url("../IMAGENES/ocho.jpeg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+    position:relative;
+
+    color:white;
+}
+
+/* ===================================== */
+/* BRILLOS */
+/* ===================================== */
+
+.brillos{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+
+    left:0;
+
+    z-index:-2;
+
+    overflow:hidden;
+}
+
+.brillos::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background-image:
+
+    radial-gradient(rgba(255,255,255,0.9) 1px, transparent 1px),
+    radial-gradient(rgba(220,180,255,0.7) 1.5px, transparent 1.5px),
+    radial-gradient(rgba(255,255,255,0.5) 2px, transparent 2px);
+
+    background-size:
+    120px 120px,
+    180px 180px,
+    250px 250px;
+
+    opacity:0.45;
+
+    animation:estrellas 12s linear infinite;
+}
+
+@keyframes estrellas{
+
+    from{
+        transform:translateY(0px);
+    }
+
+    to{
+        transform:translateY(-120px);
+    }
+}
+
+/* ===================================== */
+/* MUSICA */
+/* ===================================== */
+
+.musica{
+
+    position:fixed;
+
+    bottom:12px;
+
+    right:12px;
+
+    z-index:99999;
+
+    opacity:0.10;
+
+    transition:0.4s;
+}
+
+.musica:hover{
+
+    opacity:0.45;
+}
+
+audio{
+
+    width:95px;
+
+    height:22px;
+
+    filter:
+    brightness(0.7)
+    contrast(0.8);
+
+    border-radius:30px;
+} 
+
+/* ===================================== */
+/* CONTENEDOR */
+/* ===================================== */
+
+.sentimientos{
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:70px 20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+/* ===================================== */
+/* TITULO */
+/* ===================================== */
+
+.titulo{
+
+    text-align:center;
+
+    margin-bottom:80px;
+
+    max-width:850px;
+}
+
+.titulo h1{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:95px;
+
+    font-weight:normal;
+
+    color:#f4d9ff;
+
+    line-height:1;
+
+    margin-bottom:25px;
+
+    text-shadow:
+    0 0 12px rgba(255,255,255,0.35),
+    0 0 35px rgba(214,140,255,0.35);
+}
+
+.titulo p{
+
+    font-size:16px;
+
+    line-height:2.2;
+
+    color:#f3e8ff;
+
+    max-width:650px;
+
+    margin:auto;
+}
+
+/* ===================================== */
+/* CARTAS */
+/* ===================================== */
+
+.cartas{
+
+    width:100%;
+
+    max-width:1200px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+
+    gap:40px;
+}
+
+/* ===================================== */
+/* CARTA */
+/* ===================================== */
+
+.carta{
+
+    position:relative;
+
+    padding:45px;
+
+    border-radius:38px;
+
+    overflow:hidden;
+
+    backdrop-filter:blur(18px);
+
+    transition:0.5s;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 0 35px rgba(0,0,0,0.28);
+}
+
+/* FONDOS DIFERENTES */
+
+.carta1{
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,180,220,0.16),
+    rgba(255,255,255,0.04));
+}
+
+.carta2{
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(180,190,255,0.15),
+    rgba(255,255,255,0.04));
+}
+
+.carta3{
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(210,170,255,0.14),
+    rgba(255,255,255,0.04));
+}
+
+.carta4{
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,220,180,0.14),
+    rgba(255,255,255,0.04));
+}
+
+.carta5{
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,160,200,0.14),
+    rgba(255,255,255,0.04));
+}
+
+/* HOVER */
+
+.carta:hover{
+
+    transform:
+    translateY(-8px)
+    scale(1.01);
+
+    box-shadow:
+    0 0 45px rgba(200,140,255,0.22);
+}
+
+/* NUMERO */
+
+.carta span{
+
+    position:absolute;
+
+    top:22px;
+
+    right:28px;
+
+    font-size:60px;
+
+    font-family:'Cormorant Garamond', serif;
+
+    color:rgba(255,255,255,0.08);
+}
+
+/* TITULO */
+
+.carta h2{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size:42px;
+
+    font-weight:500;
+
+    margin-bottom:25px;
+
+    color:#fff1ff;
+
+    letter-spacing:1px;
+}
+
+/* TEXTO */
+
+.carta p{
+
+    font-size:14px;
+
+    line-height:2.2;
+
+    color:#f5efff;
+
+    text-align:justify;
+}
+
+/* ESTRELLAS */
+
+.carta::before{
+
+    content:"✦";
+
+    position:absolute;
+
+    top:18px;
+
+    left:20px;
+
+    font-size:20px;
+
+    color:rgba(255,255,255,0.35);
+}
+
+.carta::after{
+
+    content:"✦";
+
+    position:absolute;
+
+    bottom:18px;
+
+    right:20px;
+
+    font-size:20px;
+
+    color:rgba(255,255,255,0.35);
+}
+
+/* ===================================== */
+/* BOTON */
+/* ===================================== */
+
+.boton-siguiente{
+
+    margin-top:70px;
+
+    text-decoration:none;
+
+    padding:16px 42px;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+    145deg,
+    rgba(255,180,240,0.30),
+    rgba(190,150,255,0.25));
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    color:white;
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:38px;
+
+    transition:0.5s;
+
+    box-shadow:
+    0 0 25px rgba(210,140,255,0.20);
+}
+
+.boton-siguiente:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.03);
+
+    box-shadow:
+    0 0 40px rgba(220,160,255,0.35);
+}
+
+/* ===================================== */
+/* FIRMA */
+/* ===================================== */
+
+.firma{
+
+    margin-top:70px;
+
+    text-align:center;
+}
+
+.firma h2{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:42px;
+
+    font-weight:normal;
+
+    color:#f3d6ff;
+
+    margin-bottom:12px;
+
+    text-shadow:
+    0 0 15px rgba(255,255,255,0.18);
+}
+
+.firma p{
+
+    font-size:14px;
+
+    letter-spacing:6px;
+
+    color:#f5efff;
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media(max-width:900px){
+
+    .titulo h1{
+
+        font-size:70px;
+    }
+
+    .carta{
+
+        padding:35px;
+    }
+
+    .carta h2{
+
+        font-size:34px;
+    }
+}

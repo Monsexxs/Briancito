@@ -1,0 +1,1242 @@
+/* ===================================== */
+/* RESET */
+/* ===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===================================== */
+/* BODY */
+/* ===================================== */
+
+.cumple-body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:'Montserrat', sans-serif;
+
+    background:
+
+    linear-gradient(
+    rgba(0,0,0,0.58),
+    rgba(0,0,0,0.82)),
+
+    url("../IMAGENES/feria.jpeg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    background-attachment:fixed;
+
+    position:relative;
+
+    color:white;
+}
+
+/* ===================================== */
+/* LUCES */
+/* ===================================== */
+
+.luces{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    z-index:-2;
+
+    background:
+
+    radial-gradient(circle at 20% 20%,
+    rgba(255,140,0,0.16),
+    transparent 22%),
+
+    radial-gradient(circle at 80% 30%,
+    rgba(255,0,100,0.12),
+    transparent 24%),
+
+    radial-gradient(circle at 50% 80%,
+    rgba(255,220,0,0.12),
+    transparent 24%);
+
+    animation:luces 8s ease-in-out infinite;
+}
+
+@keyframes luces{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* ===================================== */
+/* MUSICA */
+/* ===================================== */
+
+.musica{
+
+    position:fixed;
+
+    bottom:12px;
+
+    right:12px;
+
+    z-index:99999;
+
+    opacity:0.10;
+
+    transition:0.4s;
+}
+
+.musica:hover{
+
+    opacity:0.45;
+}
+
+audio{
+
+    width:95px;
+
+    height:22px;
+
+    filter:
+    brightness(0.7)
+    contrast(0.8);
+
+    border-radius:30px;
+} 
+
+/* ===================================== */
+/* ENTRADA */
+/* ===================================== */
+
+.entrada{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+/* ===================================== */
+/* TICKET */
+/* ===================================== */
+
+.ticket{
+
+    width:620px;
+
+    max-width:92%;
+
+    min-height:290px;
+
+    border-radius:40px;
+
+    overflow:hidden;
+
+    position:relative;
+
+    display:flex;
+
+    background:
+
+    linear-gradient(
+    145deg,
+    rgba(45,25,8,0.98),
+    rgba(18,10,4,0.99));
+
+    border:1px solid rgba(255,210,120,0.22);
+
+    box-shadow:
+    0 30px 90px rgba(0,0,0,0.65),
+    0 0 70px rgba(255,160,0,0.12),
+    inset 0 0 35px rgba(255,180,80,0.06);
+
+    backdrop-filter:blur(14px);
+
+    transform-style:preserve-3d;
+
+    animation:ticketFloat 5s ease-in-out infinite;
+}
+
+/* AGUJEROS */
+
+.ticket::before,
+.ticket::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:38px;
+
+    height:38px;
+
+    border-radius:50%;
+
+    background:#000;
+
+    top:50%;
+
+    transform:translateY(-50%);
+}
+
+.ticket::before{
+
+    left:-18px;
+}
+
+.ticket::after{
+
+    right:-18px;
+}
+
+/* BRILLO */
+
+.ticket-brillo{
+
+    position:absolute;
+
+    width:240px;
+
+    height:240px;
+
+    border-radius:50%;
+
+    background:
+    rgba(255,255,255,0.08);
+
+    top:-100px;
+
+    left:-60px;
+
+    filter:blur(10px);
+}
+
+/* LINEA */
+
+.ticket-linea{
+
+    position:absolute;
+
+    top:0;
+
+    left:150px;
+
+    width:1px;
+
+    height:100%;
+
+    border-left:
+    2px dashed rgba(255,220,140,0.18);
+}
+
+/* ANIMACION */
+
+@keyframes ticketFloat{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* ===================================== */
+/* LADO VIP */
+/* ===================================== */
+
+.ticket-lado{
+
+    width:150px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    background:
+
+    linear-gradient(
+    180deg,
+    rgba(255,170,0,0.20),
+    rgba(255,90,0,0.08));
+}
+
+.ticket-lado span{
+
+    writing-mode:vertical-rl;
+
+    transform:rotate(180deg);
+
+    font-family:'Press Start 2P', cursive;
+
+    font-size:24px;
+
+    letter-spacing:6px;
+
+    color:#ffcf73;
+
+    text-shadow:
+    0 0 20px rgba(255,170,0,0.25);
+}
+
+/* ===================================== */
+/* CONTENIDO */
+/* ===================================== */
+
+.ticket-main{
+
+    flex:1;
+
+    padding:38px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+}
+
+/* TEXTO PEQUEÑO */
+
+.ticket-main h3{
+
+    font-family:'Press Start 2P', cursive;
+
+    font-size:9px;
+
+    line-height:2;
+
+    letter-spacing:3px;
+
+    color:#ffcf7d;
+
+    margin-bottom:18px;
+}
+
+/* TITULO */
+
+.ticket-main h1{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:82px;
+
+    line-height:0.82;
+
+    font-weight:normal;
+
+    color:#fff3d2;
+
+    margin-bottom:24px;
+
+    text-shadow:
+    0 0 35px rgba(255,190,90,0.20),
+    0 0 70px rgba(255,120,0,0.08);
+}
+
+/* INFO */
+
+.ticket-info{
+
+    display:flex;
+
+    gap:28px;
+
+    margin-bottom:18px;
+}
+
+.ticket-info p{
+
+    font-size:12px;
+
+    letter-spacing:2px;
+
+    color:#ffe5b8;
+}
+
+/* TEXTO */
+
+.ticket-texto{
+
+    width:90%;
+
+    font-size:13px;
+
+    line-height:1.9;
+
+    color:#d9c7a7;
+
+    margin-bottom:28px;
+}
+
+/* ===================================== */
+/* BOTON */
+/* ===================================== */
+
+.boton-entrar{
+
+    align-self:flex-start;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:14px 34px;
+
+    border-radius:50px;
+
+    background:
+
+    linear-gradient(
+    145deg,
+    #ffb300,
+    #ff6a00);
+
+    color:white;
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:30px;
+
+    box-shadow:
+    0 0 30px rgba(255,140,0,0.22);
+
+    transition:0.45s;
+}
+
+.boton-entrar:hover{
+
+    transform:
+    translateY(-5px)
+    scale(1.05);
+
+    box-shadow:
+    0 0 45px rgba(255,170,0,0.35);
+}
+
+/* ===================================== */
+/* PARQUE */
+/* ===================================== */
+
+.parque{
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:60px 20px;
+}
+
+.oculto{
+
+    display:none;
+}
+
+/* ===================================== */
+/* TITULO */
+/* ===================================== */
+
+.titulo-parque{
+
+    text-align:center;
+
+    margin-bottom:55px;
+}
+
+.titulo-parque h1{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:90px;
+
+    line-height:0.8;
+
+    font-weight:normal;
+
+    color:#fff2d2;
+
+    margin-bottom:16px;
+
+    text-shadow:
+    0 0 35px rgba(255,190,0,0.22);
+}
+
+.titulo-parque p{
+
+    font-size:14px;
+
+    letter-spacing:2px;
+
+    color:#ffe8c0;
+}
+
+/* ===================================== */
+/* ZONA JUEGOS */
+/* ===================================== */
+
+.zona-juegos{
+
+    width:100%;
+
+    max-width:1050px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+}
+
+/* ===================================== */
+/* JUEGOS */
+/* ===================================== */
+
+.juego{
+
+    min-height:300px;
+
+    border-radius:28px;
+
+    padding:24px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+
+    linear-gradient(
+    145deg,
+    rgba(20,20,20,0.92),
+    rgba(8,8,8,0.95));
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    box-shadow:
+    0 0 35px rgba(0,0,0,0.35);
+
+    backdrop-filter:blur(12px);
+
+    transition:0.5s;
+}
+
+.juego:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 0 50px rgba(255,180,0,0.14);
+}
+
+/* TITULOS */
+
+.juego h2{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:44px;
+
+    text-align:center;
+
+    font-weight:normal;
+
+    margin-bottom:8px;
+
+    color:#fff0c8;
+}
+
+.mini{
+
+    text-align:center;
+
+    font-size:12px;
+
+    line-height:1.7;
+
+    color:#ffe0b2;
+
+    margin-bottom:22px;
+}
+
+/* ===================================== */
+/* RULETA */
+/* ===================================== */
+
+.ruleta-container{
+
+    width:190px;
+
+    height:190px;
+
+    margin:auto;
+
+    position:relative;
+}
+
+.flecha{
+
+    position:absolute;
+
+    top:-10px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:0;
+    height:0;
+
+    border-left:14px solid transparent;
+
+    border-right:14px solid transparent;
+
+    border-top:26px solid white;
+
+    z-index:10;
+}
+
+.ruleta{
+
+    width:100%;
+
+    height:100%;
+
+    border-radius:50%;
+
+    overflow:hidden;
+
+    border:7px solid #ffd36e;
+
+    position:relative;
+
+    transition:5s cubic-bezier(0.17,0.67,0.18,1);
+
+    box-shadow:
+    0 0 35px rgba(255,180,0,0.18);
+
+    background:
+    conic-gradient(
+    #ff4f7d 0deg 60deg,
+    #ff9500 60deg 120deg,
+    #ffd000 120deg 180deg,
+    #ff5d5d 180deg 240deg,
+    #ff8400 240deg 300deg,
+    #ffc800 300deg 360deg);
+}
+
+.ruleta::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:24px;
+
+    height:24px;
+
+    border-radius:50%;
+
+    background:white;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+}
+
+.segmento{
+
+    position:absolute;
+
+    width:50%;
+
+    height:50%;
+
+    top:50%;
+
+    left:50%;
+
+    transform-origin:0% 0%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    padding-top:14px;
+
+    text-align:center;
+
+    font-size:8px;
+
+    font-weight:bold;
+
+    color:white;
+}
+
+.s1{ transform:rotate(0deg) translateY(-90px); }
+.s2{ transform:rotate(60deg) translateY(-90px); }
+.s3{ transform:rotate(120deg) translateY(-90px); }
+.s4{ transform:rotate(180deg) translateY(-90px); }
+.s5{ transform:rotate(240deg) translateY(-90px); }
+.s6{ transform:rotate(300deg) translateY(-90px); }
+
+/* ===================================== */
+/* BOTONES */
+/* ===================================== */
+
+.boton-juego,
+.boton-fuegos{
+
+    border:none;
+
+    cursor:pointer;
+
+    display:block;
+
+    margin:auto;
+
+    padding:12px 28px;
+
+    border-radius:40px;
+
+    background:
+
+    linear-gradient(
+    145deg,
+    #ff2d6f,
+    #ff9a00);
+
+    color:white;
+
+    font-size:12px;
+
+    letter-spacing:2px;
+
+    font-weight:bold;
+
+    transition:0.4s;
+
+    box-shadow:
+    0 0 25px rgba(255,120,0,0.20);
+}
+
+.boton-juego:hover,
+.boton-fuegos:hover{
+
+    transform:
+    scale(1.05)
+    translateY(-3px);
+}
+
+/* ===================================== */
+/* GLOBOS */
+/* ===================================== */
+
+.globos{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:10px;
+}
+
+.globo{
+
+    width:58px;
+
+    height:75px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    position:relative;
+
+    animation:flotar 4s ease-in-out infinite;
+
+    background:
+
+    radial-gradient(circle at 30% 25%,
+    rgba(255,255,255,0.85),
+    #ff4d8f 20%,
+    #6e0025 100%);
+
+    box-shadow:
+    0 0 20px rgba(255,0,90,0.25);
+
+    transition:0.35s;
+}
+
+.globo:hover{
+
+    transform:scale(1.08);
+}
+
+.globo::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:2px;
+
+    height:28px;
+
+    background:white;
+
+    bottom:-28px;
+
+    left:50%;
+}
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* ===================================== */
+/* CORAZONES */
+/* ===================================== */
+
+.zona-corazones{
+
+    width:100%;
+
+    height:150px;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.corazon{
+
+    position:absolute;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    animation:subir 6s linear infinite;
+}
+
+.corazon:nth-child(1){
+
+    left:10%;
+    animation-delay:0s;
+}
+
+.corazon:nth-child(2){
+
+    left:35%;
+    animation-delay:1s;
+}
+
+.corazon:nth-child(3){
+
+    left:60%;
+    animation-delay:2s;
+}
+
+.corazon:nth-child(4){
+
+    left:75%;
+    animation-delay:3s;
+}
+
+.corazon:nth-child(5){
+
+    left:50%;
+    animation-delay:4s;
+}
+
+@keyframes subir{
+
+    from{
+
+        bottom:-60px;
+    }
+
+    to{
+
+        bottom:180px;
+    }
+}
+
+/* ===================================== */
+/* MENSAJES */
+/* ===================================== */
+
+.mensaje-flotante{
+
+    position:fixed;
+
+    padding:14px 24px;
+
+    border-radius:30px;
+
+    background:
+
+    linear-gradient(
+    145deg,
+    rgba(25,25,25,0.96),
+    rgba(10,10,10,0.98));
+
+    border:1px solid rgba(255,200,100,0.12);
+
+    color:#fff0d0;
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:28px;
+
+    z-index:999999;
+
+    pointer-events:none;
+
+    animation:mensaje 4s ease forwards;
+}
+
+@keyframes mensaje{
+
+    0%{
+
+        opacity:0;
+
+        transform:
+        translateY(20px)
+        scale(0.8);
+    }
+
+    15%{
+
+        opacity:1;
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:
+        translateY(-80px)
+        scale(1.05);
+    }
+}
+
+/* ===================================== */
+/* PREMIO */
+/* ===================================== */
+
+.premio-popup{
+
+    position:fixed;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:310px;
+
+    max-width:90%;
+
+    padding:34px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    z-index:999999;
+
+    background:
+
+    linear-gradient(
+    145deg,
+    rgba(18,18,18,0.98),
+    rgba(8,8,8,0.99));
+
+    border:1px solid rgba(255,200,100,0.16);
+
+    box-shadow:
+    0 0 60px rgba(255,160,0,0.16);
+
+    animation:popup 0.5s ease;
+}
+
+.premio-popup h3{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:50px;
+
+    color:#ffd470;
+
+    font-weight:normal;
+
+    margin-bottom:12px;
+}
+
+.premio-popup p{
+
+    line-height:1.9;
+
+    color:#fff0d0;
+
+    font-size:13px;
+}
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translate(-50%,-50%)
+        scale(0.7);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+    }
+}
+
+/* ===================================== */
+/* CHISPAS */
+/* ===================================== */
+
+.chispa,
+.firework{
+
+    position:fixed;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+    z-index:99999;
+
+    animation:explosion 1.4s ease forwards;
+}
+
+@keyframes explosion{
+
+    from{
+
+        opacity:1;
+
+        transform:
+        translate(0,0)
+        scale(1);
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:
+        translate(var(--x), var(--y))
+        scale(0);
+    }
+}
+
+/* ===================================== */
+/* FINAL */
+/* ===================================== */
+
+.final{
+
+    margin-top:80px;
+
+    text-align:center;
+}
+
+.final h1{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:82px;
+
+    line-height:0.85;
+
+    font-weight:normal;
+
+    color:#fff0d0;
+
+    margin-bottom:20px;
+
+    text-shadow:
+    0 0 35px rgba(255,180,0,0.20);
+}
+
+.final p{
+
+    width:70%;
+
+    margin:auto;
+
+    font-size:14px;
+
+    line-height:2;
+
+    color:#ffe8c0;
+}
+
+/* ===================================== */
+/* FIRMA */
+/* ===================================== */
+
+.firma{
+
+    margin-top:70px;
+
+    text-align:center;
+}
+
+.firma h2{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:38px;
+
+    font-weight:normal;
+
+    color:#ffd18a;
+
+    margin-bottom:10px;
+}
+
+.firma p{
+
+    font-size:11px;
+
+    letter-spacing:6px;
+
+    color:#fff0d5;
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media(max-width:850px){
+
+    .ticket{
+
+        flex-direction:column;
+    }
+
+    .ticket-lado{
+
+        width:100%;
+
+        height:80px;
+    }
+
+    .ticket-lado span{
+
+        writing-mode:horizontal-tb;
+
+        transform:none;
+
+        font-size:22px;
+    }
+
+    .ticket-linea{
+
+        display:none;
+    }
+
+    .ticket-main h1{
+
+        font-size:66px;
+    }
+
+    .titulo-parque h1{
+
+        font-size:72px;
+    }
+
+    .final h1{
+
+        font-size:62px;
+    }
+
+    .final p{
+
+        width:95%;
+    }
+}

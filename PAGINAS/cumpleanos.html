@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Cumpleaños </title>
+
+    <!-- CSS -->
+
+    <link
+    rel="stylesheet"
+    href="../css/cumpleanos.css">
+
+    <!-- FUENTES -->
+
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;700&family=Press+Start+2P&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body class="cumple-body">
+
+    <!-- =========================== -->
+    <!-- LUCES -->
+    <!-- =========================== -->
+
+    <div class="luces"></div>
+
+    <!-- =========================== -->
+    <!-- MUSICA -->
+    <!-- =========================== -->
+
+    <div class="musica">
+
+        <audio
+        autoplay
+        loop
+        controls>
+
+            <source
+            src="../IMAGENES/WhatsApp Audio 2026-05-12 at 10.09.01 PM.mpeg"
+            type="audio/mpeg">
+
+        </audio>
+
+    </div>
+
+    <!-- =========================== -->
+    <!-- ENTRADA -->
+    <!-- =========================== -->
+
+    <section
+    class="entrada"
+    id="entrada">
+
+        <!-- TICKET -->
+
+        <div class="ticket">
+
+            <div class="ticket-brillo"></div>
+
+            <div class="ticket-linea"></div>
+
+            <!-- LADO IZQUIERDO -->
+
+            <div class="ticket-lado">
+
+                <span>VIP</span>
+
+            </div>
+
+            <!-- CONTENIDO -->
+
+            <div class="ticket-main">
+
+                <h3>
+
+                    NIGHT FESTIVAL PASS
+
+                </h3>
+
+                <h1>
+
+                    Happy
+                    <br>
+                    Birthday
+
+                </h1>
+
+                <div class="ticket-info">
+
+                    <p>
+
+                        Admit One
+
+                    </p>
+
+                    <p>
+
+                        Brian Arthur 
+
+                    </p>
+
+                </div>
+
+                <div class="ticket-texto">
+
+                    Every attraction inside
+                    this park was made only
+                    for you tonight 
+
+                </div>
+
+                <button
+                class="boton-entrar"
+                id="abrirParque">
+
+                    Entra al parque
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================== -->
+    <!-- PARQUE -->
+    <!-- =========================== -->
+
+    <section
+    class="parque oculto"
+    id="parque">
+
+        <!-- TITULO -->
+
+        <div class="titulo-parque">
+
+            <h1>
+
+                Festival
+                <br>
+                de cumpleaños
+
+            </h1>
+
+            <p>
+
+                Bienvenido a tu noche especial 
+
+            </p>
+
+        </div>
+
+        <!-- =========================== -->
+        <!-- ZONA DE JUEGOS -->
+        <!-- =========================== -->
+
+        <div class="zona-juegos">
+
+            <!-- RULETA -->
+
+            <div class="juego">
+
+                <h2>
+
+                    Ruleta del amor
+
+                </h2>
+
+                <p class="mini">
+
+                    Gírala y desbloquea
+                    un premio ✨
+
+                </p>
+
+                <div class="ruleta-container">
+
+                    <div class="flecha"></div>
+
+                    <div
+                    class="ruleta"
+                    id="ruleta">
+
+                        <div class="segmento s1">
+
+                            100 BESOS
+
+                        </div>
+
+                        <div class="segmento s2">
+
+                            UNA CITA
+
+                        </div>
+
+                        <div class="segmento s3">
+
+                            ABRAZOS
+
+                        </div>
+
+                        <div class="segmento s4">
+
+                            TE AMO
+
+                        </div>
+
+                        <div class="segmento s5">
+
+                            CINE 
+
+                        </div>
+
+                        <div class="segmento s6">
+
+                            COMIDA
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <button
+                class="boton-juego"
+                id="girarRuleta">
+
+                    GIRAR
+
+                </button>
+
+            </div>
+
+            <!-- GLOBOS -->
+
+            <div class="juego">
+
+                <h2>
+
+                    Revienta los globos
+
+                </h2>
+
+                <p class="mini">
+
+                    Cada globo tiene
+                    una sorpresa 🎈
+
+                </p>
+
+                <div class="globos">
+
+                    <div
+                    class="globo"
+                    data-msg="💋 Premio: 20 besos">
+
+                    </div>
+
+                    <div
+                    class="globo"
+                    data-msg="🍿 Premio: cine juntos">
+
+                    </div>
+
+                    <div
+                    class="globo"
+                    data-msg="🍔 Premio: comer donde quieras">
+
+                    </div>
+
+                    <div
+                    class="globo"
+                    data-msg="💖 Premio: abrazos infinitos">
+
+                    </div>
+
+                    <div
+                    class="globo"
+                    data-msg="🎁 Premio: cita sorpresa">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CORAZONES -->
+
+            <div class="juego">
+
+                <h2>
+
+                    Atrapa los corazones
+
+                </h2>
+
+                <p class="mini">
+
+                    Atrápalos todos 💘
+
+                </p>
+
+                <div class="zona-corazones">
+
+                    <div class="corazon">💖</div>
+
+                    <div class="corazon">💘</div>
+
+                    <div class="corazon">💗</div>
+
+                    <div class="corazon">💕</div>
+
+                    <div class="corazon">💞</div>
+
+                </div>
+
+            </div>
+
+            <!-- FUEGOS -->
+
+            <div class="juego">
+
+                <h2>
+
+                    Fuegos artificiales
+
+                </h2>
+
+                <p class="mini">
+
+                    Ilumina el cielo 🎆
+
+                </p>
+
+                <button
+                class="boton-fuegos"
+                id="fuegosBtn">
+
+                    COMENZAR SHOW
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- FINAL -->
+
+        <div class="final">
+
+            <h1>
+
+                Feliz Cumpleaños
+                Mi niño hermoso
+
+            </h1>
+
+            <p>
+
+                Y como final 
+                Gracias por existir,
+                por ser tú,
+                y por hacer mi mundo
+                muchísimo más bonito 💗
+
+            </p>
+
+        </div>
+
+        <!-- FIRMA -->
+
+        <div class="firma">
+
+            <h2>
+
+                Hecho por el amor de tu vida
+
+            </h2>
+
+            <p>
+
+                Belen Alarcón
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- JS -->
+
+    <script
+    src="../JS/cumpleanos.js">
+
+    </script>
+    <script src="../JS/musica.js"></script>
+
+</body>
+
+</html>
